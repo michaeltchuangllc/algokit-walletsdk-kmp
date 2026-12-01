@@ -136,10 +136,9 @@ timeline
              : ✅ Seed Vault - Migrate seed vault related modules to own repo
              : ✅ Seed Vault - Support Algorand Seed Vault seeds in Liquid Auth/Stream
              : 🔄 Seed Vault - React Native sample app talking to Seed Vault SDK
+             : 🔄 Seed Vault - Add in WASM runtime into TEE
              : Liquid Auth - Docs site is chain agnostic with use-wallet v5 (Algorand, Solana, etc)
-             : Seed Vault - Add in WASM runtime into TEE
              : Seed Vault - Integrate Use-Wallet v5 with chain-agnostic accounts
-             
 
     section Future 🔮
     Backlog  : Onboarding - PQ Passkeys
