@@ -18,13 +18,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.navigation.NavController
-import com.michaeltchuang.seedvault.sdk.SeedVaultServiceConstants
-import com.michaeltchuang.seedvault.sdk.client.SeedVaultServiceClient
 import com.michaeltchuang.walletsdk.core.foundation.utils.Chain
 import com.michaeltchuang.walletsdk.ui.base.navigation.AlgoKitScreens
 import com.michaeltchuang.walletsdk.ui.onboarding.viewmodels.SelectSeedViewModel
 import com.solanamobile.seedvault.Wallet
 import com.solanamobile.seedvault.WalletContractV1
+import io.github.michaeltchuangllc.seedvault.sdk.SeedVaultServiceConstants
+import io.github.michaeltchuangllc.seedvault.sdk.client.SeedVaultServiceClient
 import org.koin.compose.viewmodel.koinViewModel
 
 /**

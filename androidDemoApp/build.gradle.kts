@@ -15,10 +15,14 @@ fun calculateVersionName(): String = (extra["calculateVersionName"] as () -> Str
 
 android {
     namespace = "com.michaeltchuang.walletsdk.demo.android"
-    compileSdk =
-        libs.versions.android.compileSdk
-            .get()
-            .toInt()
+    compileSdk {
+        val (major, minor) =
+            libs.versions.android.compileSdk
+                .get()
+                .split(".")
+                .map { it.toInt() }
+        version = release(major) { minorApiLevel = minor }
+    }
 
     defaultConfig {
         minSdk =

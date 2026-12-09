@@ -2,8 +2,8 @@ package com.michaeltchuang.walletsdk.core.passkeys.domain
 
 import android.content.Context
 import app.perawallet.deterministicP256.DeterministicP256
-import com.michaeltchuang.seedvault.sdk.SeedVaultServiceConstants
-import com.michaeltchuang.seedvault.sdk.client.SeedVaultServiceClient
+import io.github.michaeltchuangllc.seedvault.sdk.SeedVaultServiceConstants
+import io.github.michaeltchuangllc.seedvault.sdk.client.SeedVaultServiceClient
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext

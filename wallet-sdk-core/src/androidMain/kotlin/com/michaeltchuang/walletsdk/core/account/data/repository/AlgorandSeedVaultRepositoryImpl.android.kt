@@ -1,11 +1,11 @@
 package com.michaeltchuang.walletsdk.core.account.data.repository
 
 import android.content.Context
-import com.michaeltchuang.seedvault.sdk.client.SeedVaultServiceClient
-import com.michaeltchuang.seedvault.sdk.domain.model.SeedVaultSeed
 import com.michaeltchuang.walletsdk.core.account.domain.model.algorand.AlgorandSeedVaultSeed
 import com.michaeltchuang.walletsdk.core.account.domain.model.algorand.AlgorandSeedVaultSeedAccount
 import com.michaeltchuang.walletsdk.core.account.domain.repository.algorand.AlgorandSeedVaultRepository
+import io.github.michaeltchuangllc.seedvault.sdk.client.SeedVaultServiceClient
+import io.github.michaeltchuangllc.seedvault.sdk.domain.model.SeedVaultSeed
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext

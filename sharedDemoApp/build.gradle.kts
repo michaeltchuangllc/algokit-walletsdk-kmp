@@ -15,10 +15,14 @@ plugins {
 kotlin {
     androidLibrary {
         namespace = "com.michaeltchuang.walletsdk.demo"
-        compileSdk =
-            libs.versions.android.compileSdk
-                .get()
-                .toInt()
+        compileSdk {
+            val (major, minor) =
+                libs.versions.android.compileSdk
+                    .get()
+                    .split(".")
+                    .map { it.toInt() }
+            version = release(major) { minorApiLevel = minor }
+        }
         minSdk =
             libs.versions.android.minSdk
                 .get()
