@@ -143,8 +143,7 @@ timeline
              : Liquid Auth - Docs site is chain agnostic with use-wallet v5 (Algorand, Solana, etc)
              : Seed Vault - Integrate Use-Wallet v5 with chain-agnostic accounts
              : Liquid Stream - Website showing latest escrow session vault activity
-             : Onboarding - Rekey flow
-             : Onboarding - Liquid Auth (Rekeyed Accounts)
+             : Onboarding - Rekey flow and Liquid Auth (Rekeyed Accounts)
              : Settings - Localization (Chinese, Spanish, French, Portuguese, Japanese, Korean, German)
              : Liquid Stream - Switch to new Liquid-Auth-Core SDK
              : Liquid Stream - Implement new landscape Figma Liquid Stream app screens
