@@ -1,7 +1,7 @@
 package com.michaeltchuang.walletsdk.core.account.data.repository
 
-import com.michaeltchuang.seedvault.sdk.domain.model.SeedVaultAccount
-import com.michaeltchuang.seedvault.sdk.domain.model.SeedVaultSeed
+import io.github.michaeltchuangllc.seedvault.sdk.domain.model.SeedVaultAccount
+import io.github.michaeltchuangllc.seedvault.sdk.domain.model.SeedVaultSeed
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test

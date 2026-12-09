@@ -24,10 +24,14 @@ fun getGitHash(): String = (extra["getGitHash"] as () -> String).invoke()
 kotlin {
     android {
         namespace = "com.michaeltchuang.walletsdk.ui"
-        compileSdk =
-            libs.versions.android.compileSdk
-                .get()
-                .toInt()
+        compileSdk {
+            val (major, minor) =
+                libs.versions.android.compileSdk
+                    .get()
+                    .split(".")
+                    .map { it.toInt() }
+            version = release(major) { minorApiLevel = minor }
+        }
         minSdk =
             libs.versions.android.minSdk
                 .get()

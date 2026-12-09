@@ -3,6 +3,7 @@ package com.michaeltchuang.walletsdk.demo.ui.screens
 import algokit_walletsdk_kmp.shareddemoapp.generated.resources.Res
 import algokit_walletsdk_kmp.shareddemoapp.generated.resources.no_account_list
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -30,6 +31,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
@@ -50,6 +52,9 @@ import org.koin.compose.viewmodel.koinViewModel
 
 private const val CONFETTI_DURATION = 5000L
 private val FAB_PADDING = 32.dp
+
+// Lets the last row scroll clear of the FAB: its height (56) and Scaffold spacing (16) on top of our padding
+private val FAB_CLEARANCE = 56.dp + 16.dp + FAB_PADDING
 private const val TAG = "AccountListScreen"
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -161,7 +166,7 @@ fun AccountListScreen(
 @Composable
 private fun AccountListContent(
     state: AccountListViewModel.AccountsState,
-    padding: androidx.compose.foundation.layout.PaddingValues,
+    padding: PaddingValues,
     onAccountItemClick: (String) -> Unit,
 ) {
     Box(
@@ -181,6 +186,7 @@ private fun AccountListContent(
             is AccountListViewModel.AccountsState.Content -> {
                 AccountsList(
                     accounts = state.accounts,
+                    bottomPadding = padding.calculateBottomPadding() + FAB_CLEARANCE,
                     onAccountItemClick = onAccountItemClick,
                 )
             }
@@ -226,6 +232,7 @@ private fun CenteredLoader() {
 @Composable
 private fun AccountsList(
     accounts: List<AccountLite>,
+    bottomPadding: Dp,
     onAccountItemClick: (String) -> Unit,
 ) {
     if (accounts.isEmpty()) {
@@ -233,6 +240,7 @@ private fun AccountsList(
     } else {
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(bottom = bottomPadding),
         ) {
             items(
                 accounts,
